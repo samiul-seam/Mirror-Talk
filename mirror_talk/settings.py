@@ -36,7 +36,9 @@ INSTALLED_APPS = [
     'chat',
     'memory',
     'account',
+    'friends',
 ]
+
 
 MIDDLEWARE = [
     "corsheaders.middleware.CorsMiddleware",
